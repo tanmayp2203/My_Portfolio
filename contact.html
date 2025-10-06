@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="nav-link">About</a>
+            <a href="education_skills.html" class="nav-link">Education & Skills</a>
+            <a href="projects.html" class="nav-link">Projects</a>
+            <a href="certifications.html" class="nav-link">Certifications</a>
+            <a href="resume.html" class="nav-link">Resume</a>
+            <a href="contact.html" class="nav-link active">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="contact" class="page-section">
+            <h2 class="section-title">📧 Get In Touch</h2>
+            <p class="contact-info">
+                <strong>Phone:</strong> +91 7756963190 <br>
+                <strong>Email:</strong> tanmayp2203@gmail.com <br>
+                <strong>LinkedIn:</strong> www.linkedin.com/in/tanmay-patil-47a00b2a3<br>
+                <strong>GitHub:</strong> https://github.com/tanmayp2203 
+
+            </p>
+
+            <form class="contact-form">
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+            <p class="form-note">*Note: For this form to send an actual email, you would need a backend service (like PHP or a serverless function).</p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
